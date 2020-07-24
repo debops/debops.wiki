@@ -2,6 +2,13 @@ This page is meant to be used to find other people that work on different DebOps
 
 When a role is ready to be merged, you can create a pull request against the [`debops/debops`](https://github.com/debops/debops/) repository for a review and merge.
 
+### Contrib roles in the [`debops/debops`](https://github.com/debops/debops) repository
+
+These roles are already merged in the monorepo, but they are not yet integrated with the main set of playbooks.
+
+- [`apparmor`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.apparmor) - role for [AppaArmor](https://en.wikipedia.org/wiki/AppArmor) management
+- [`bitcoind`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.bitcoind) - role for [`bitcoind`](https://en.bitcoin.it/wiki/Bitcoind) service
+
 ### [CipherMail repository](https://gitlab.com/ciphermail)
 - [`rspamd`](https://gitlab.com/ciphermail/debops.rspamd) - role for [Rspamd](https://rspamd.com/)
 - [`simplesamlphp`](https://gitlab.com/ciphermail/debops.simplesamlphp) - role for [SimpleSAMLphp](https://simplesamlphp.org/)
