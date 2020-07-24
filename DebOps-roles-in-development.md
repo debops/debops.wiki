@@ -36,7 +36,7 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`bareos_storage`](https://git.compraactiva.me/debops/ansible-nmm-bareos-storage/tree/master) - role for Bareos Storage service
 - [`bareos_webui`](https://git.compraactiva.me/debops/ansible-nmm-bareos-webui/tree/master) - role for Bareos Web interface
 - [`mongodb_charts`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-charts/tree/master) - role for [MongoDB Charts](https://docs.mongodb.com/charts/master/) tool
-- [`rabbitmq`](https://git.compraactiva.me/debops/ansible-nmm-rabbitmq/tree/master) - role for [RabbitMQ](https://www.rabbitmq.com/)
+- [`rabbitmq`](https://git.compraactiva.me/debops/ansible-nmm-rabbitmq/tree/master) - role for [RabbitMQ](https://www.rabbitmq.com/) - obsoleted by `rabbitmq_server` role
 - [`hbase`](https://git.compraactiva.me/debops/ansible-nmm-hbase/tree/master) - role for [Apache HBase](https://hbase.apache.org/)
 - [`hadoop`](https://git.compraactiva.me/debops/ansible-nmm-hadoop/tree/master) - role for [Apache Hadoop](https://hadoop.apache.org/)
 - [`strongswan`](https://git.compraactiva.me/debops/ansible-nmm-strongswan/tree/master) - role for [strongSwan](https://www.strongswan.org/) IPSEC VPN
@@ -59,9 +59,9 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`oracle_java`](https://git.compraactiva.me/debops/ansible-nmm-oracle-java/tree/master) - role for [Oracle Java](https://java.com/)
 - [`codoforum`](https://git.compraactiva.me/debops/ansible-nmm-codoforum/tree/master) - role for [Codoforum](https://codoforum.com/)
 - [`graphite`](https://git.compraactiva.me/debops/ansible-nmm-graphite/tree/master) - role for [Graphite](https://graphiteapp.org/)
-- [`kibana`](https://git.compraactiva.me/debops/ansible-nmm-kibana/tree/master) - role for [Kibana](https://www.elastic.co/kibana)
+- [`kibana`](https://git.compraactiva.me/debops/ansible-nmm-kibana/tree/master) - role for [Kibana](https://www.elastic.co/kibana) - obsoleted by `kibana` role
 - [`jenkins`](https://git.compraactiva.me/debops/ansible-nmm-jenkins/tree/master) - role for [Jenkins](https://www.jenkins.io/)
 - [`openvz_ct`](https://git.compraactiva.me/debops/ansible-nmm-openvz-ct/tree/master) - management of [OpenVZ](https://openvz.org/) containers
 - [`ansible_controller`](https://git.compraactiva.me/debops/ansible-nmm-ansible-controller/tree/master) - Ansible Controller management role
-- [`golang`](https://git.compraactiva.me/debops/ansible-nmm-golang/tree/master) role for [Go language](https://golang.org/) environment
-- [`composer`](https://git.compraactiva.me/debops/ansible-nmm-composer/tree/master) - role for [PHP Composer](https://getcomposer.org/)
+- [`golang`](https://git.compraactiva.me/debops/ansible-nmm-golang/tree/master) role for [Go language](https://golang.org/) environment - obsoleted by `golang` role
+- [`composer`](https://git.compraactiva.me/debops/ansible-nmm-composer/tree/master) - role for [PHP Composer](https://getcomposer.org/) - obsoleted by `php` role
