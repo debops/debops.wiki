@@ -33,6 +33,7 @@ When a role is ready to be merged, you can create a pull request against the [`d
 - [`mongodb`](https://git.compraactiva.me/debops/ansible-nmm-mongodb/tree/master) - role for MongoDB client management
 - [`aws`](https://git.compraactiva.me/debops/ansible-nmm-aws/tree/master) - role for various [Amazon Web Services](https://aws.amazon.com/) configuration
 - [`sensu`](https://git.compraactiva.me/debops/ansible-nmm-sensu/tree/master) - role for [Sensu](https://sensu.io/)
+- [`uchiwa`](https://git.compraactiva.me/debops/ansible-nmm-uchiwa/tree/master) - role for [Uchiwa](https://uchiwa.io/), a Sensu dashboard
 - [`search_guard`](https://git.compraactiva.me/debops/ansible-nmm-search-guard/tree/master) - role for Elasticsearch [Search Guard](https://search-guard.com/) plugin
 - [`php_sqlsrv`](https://git.compraactiva.me/debops/ansible-nmm-php-sqlsrv/tree/master) - role for [Microsoft SQL drivers](https://www.microsoft.com/en-us/download/details.aspx?id=20098) for PHP
 - [`filebeat`](https://git.compraactiva.me/debops/ansible-nmm-filebeat/tree/master) - role for [Filebeat](https://www.elastic.co/beats/filebeat)
@@ -46,3 +47,10 @@ When a role is ready to be merged, you can create a pull request against the [`d
 - [`gpg`](https://git.compraactiva.me/debops/ansible-nmm-gpg/tree/master) - role for GPG key management
 - [`oracle_java`](https://git.compraactiva.me/debops/ansible-nmm-oracle-java/tree/master) - role for [Oracle Java](https://java.com/)
 - [`codoforum`](https://git.compraactiva.me/debops/ansible-nmm-codoforum/tree/master) - role for [Codoforum](https://codoforum.com/)
+- [`graphite`](https://git.compraactiva.me/debops/ansible-nmm-graphite/tree/master) - role for [Graphite](https://graphiteapp.org/)
+- [`kibana`](https://git.compraactiva.me/debops/ansible-nmm-kibana/tree/master) - role for [Kibana](https://www.elastic.co/kibana)
+- [`jenkins`](https://git.compraactiva.me/debops/ansible-nmm-jenkins/tree/master) - role for [Jenkins](https://www.jenkins.io/)
+- [`openvz_ct`](https://git.compraactiva.me/debops/ansible-nmm-openvz-ct/tree/master) - management of [OpenVZ](https://openvz.org/) containers
+- [`ansible_controller`](https://git.compraactiva.me/debops/ansible-nmm-ansible-controller/tree/master) - Ansible Controller management role
+- [`golang`](https://git.compraactiva.me/debops/ansible-nmm-golang/tree/master) role for [Go language](https://golang.org/) environment
+- [`composer`](https://git.compraactiva.me/debops/ansible-nmm-composer/tree/master) - role for [PHP Composer](https://getcomposer.org/)
