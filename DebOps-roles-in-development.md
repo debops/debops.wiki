@@ -8,7 +8,11 @@ When a role is ready to be merged, you can create a pull request against the [`d
   - [`rspamd`](https://gitlab.com/ciphermail/debops.rspamd) - role for [Rspamd](https://rspamd.com/)
   - [`simplesamlphp`](https://gitlab.com/ciphermail/debops.simplesamlphp) - role for [SimpleSAMLphp](https://simplesamlphp.org/)
   - [`selfservicepassword`](https://gitlab.com/ciphermail/debops.selfservicepassword) - role for [LDAP Self Service Password](https://ltb-project.org/documentation/self-service-password)
+  - [`openvpn`](https://gitlab.com/ciphermail/debops.openvpn) - role for [OpenVPN](https://openvpn.net/)
+  - [`matomo`](https://gitlab.com/ciphermail/debops.matomo) - role for [Matomo Analytics](https://matomo.org/)
   - [`dhcpd`](https://gitlab.com/ciphermail/debops.dhcpd) - a redesigned role for [ISC DHCP server](https://www.isc.org/dhcp/)
+  - [`dnsui`](https://gitlab.com/ciphermail/debops.dnsui) - role for [Opera DNS UI](https://github.com/operasoftware/dns-ui)
+  - [`powerdns_auth`](https://gitlab.com/ciphermail/debops.powerdns_auth) - role for [PowerDNS](https://www.powerdns.com/) authoritative server
 
 List of ideas, proposals and changes for existing roles
 
