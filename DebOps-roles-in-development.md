@@ -20,8 +20,12 @@ When a role is ready to be merged, you can create a pull request against the [`d
 - [DebOps @ CompraActiva.me](https://git.compraactiva.me/groups/debops)
   - [`predictionio`](https://git.compraactiva.me/debops/ansible-nmm-predictionio/tree/master) - role for [Apache PredictionIO](https://predictionio.apache.org/)
   - [`logstash`](https://git.compraactiva.me/debops/ansible-nmm-logstash/tree/master) - role for [Logstash](https://www.elastic.co/logstash)
+  - [`bareos_client`](https://git.compraactiva.me/debops/ansible-nmm-bareos-client/tree/master) role for Bareos backup client
   - [`bareos_common`](https://git.compraactiva.me/debops/ansible-nmm-bareos-common/tree/master) - role for common Bareos configuration
+  - [`bareos_director`](https://git.compraactiva.me/debops/ansible-nmm-bareos-director/tree/master) - role for Bareos Director service
   - [`bareos_s3`](https://git.compraactiva.me/debops/ansible-nmm-bareos-s3/tree/master) - role for [Bareos](https://www.bareos.org/en/) Amazon S3 integration
+  - [`bareos_storage`](https://git.compraactiva.me/debops/ansible-nmm-bareos-storage/tree/master) - role for Bareos Storage service
+  - [`bareos_webui`](https://git.compraactiva.me/debops/ansible-nmm-bareos-webui/tree/master) - role for Bareos Web interface
   - [`mongodb_charts`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-charts/tree/master) - role for [MongoDB Charts](https://docs.mongodb.com/charts/master/) tool
   - [`rabbitmq`](https://git.compraactiva.me/debops/ansible-nmm-rabbitmq/tree/master) - role for [RabbitMQ](https://www.rabbitmq.com/)
   - [`hbase`](https://git.compraactiva.me/debops/ansible-nmm-hbase/tree/master) - role for [Apache HBase](https://hbase.apache.org/)
@@ -34,3 +38,7 @@ When a role is ready to be merged, you can create a pull request against the [`d
   - [`search_guard`](https://git.compraactiva.me/debops/ansible-nmm-search-guard/tree/master) - role for Elasticsearch [Search Guard](https://search-guard.com/) plugin
   - [`php_sqlsrv`](https://git.compraactiva.me/debops/ansible-nmm-php-sqlsrv/tree/master) - role for [Microsoft SQL drivers](https://www.microsoft.com/en-us/download/details.aspx?id=20098) for PHP
   - [`filebeat`](https://git.compraactiva.me/debops/ansible-nmm-filebeat/tree/master) - role for [Filebeat](https://www.elastic.co/beats/filebeat)
+  - [`confluence`](https://git.compraactiva.me/debops/ansible-nmm-confluence/tree/master) - role for [Atlassian Confluence](https://www.atlassian.com/pl/software/confluence)
+  - [`jira`](https://git.compraactiva.me/debops/ansible-nmm-jira/tree/master) - role for [Atlassian Jira](https://www.atlassian.com/pl/software/jira)
+  - [`grafana`](https://git.compraactiva.me/debops/ansible-nmm-grafana/tree/master) - role for [Grafana](https://grafana.com/)
+  - [`nexus`](https://git.compraactiva.me/debops/ansible-nmm-nexus/tree/master) - role for [Nexus Repository Manager](https://www.sonatype.com/nexus-repository-oss) (OSS)
