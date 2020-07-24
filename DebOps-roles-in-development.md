@@ -42,3 +42,9 @@ When a role is ready to be merged, you can create a pull request against the [`d
   - [`jira`](https://git.compraactiva.me/debops/ansible-nmm-jira/tree/master) - role for [Atlassian Jira](https://www.atlassian.com/pl/software/jira)
   - [`grafana`](https://git.compraactiva.me/debops/ansible-nmm-grafana/tree/master) - role for [Grafana](https://grafana.com/)
   - [`nexus`](https://git.compraactiva.me/debops/ansible-nmm-nexus/tree/master) - role for [Nexus Repository Manager](https://www.sonatype.com/nexus-repository-oss) (OSS)
+  - [`proxmox_lxc`](https://git.compraactiva.me/debops/ansible-nmm-proxmox-lxc/tree/master) - management of LXC containers in [Proxmox](https://pve.proxmox.com/wiki/Linux_Container)
+  - [`android_sdk`](https://git.compraactiva.me/debops/ansible-nmm-android-sdk/tree/master) - role for [Android SDK](https://developer.android.com/studio)
+  - [`spark`](https://git.compraactiva.me/debops/ansible-nmm-spark/tree/master) - role for [Apache Spark](https://spark.apache.org/)
+  - [`gpg`](https://git.compraactiva.me/debops/ansible-nmm-gpg/tree/master) - role for GPG key management
+  - [`oracle_java`](https://git.compraactiva.me/debops/ansible-nmm-oracle-java/tree/master) - role for [Oracle Java](https://java.com/)
+  - [`codoforum`](https://git.compraactiva.me/debops/ansible-nmm-codoforum/tree/master) - role for [Codoforum](https://codoforum.com/)
