@@ -16,3 +16,6 @@ When a role is ready to be merged, you can create a pull request against the [`d
 
 - [Beuth HRZ DebOps roles](https://gitlab.beuth-hochschule.de/HRZ-debops-roles) repository
   - [`nav`](https://gitlab.beuth-hochschule.de/HRZ-debops-roles/nav) - role for [Network Administration Visualised](https://nav.uninett.no/)
+
+- [DebOps @ CompraActiva.me](https://git.compraactiva.me/groups/debops)
+  - [`strongswan`](https://git.compraactiva.me/debops/ansible-nmm-strongswan/tree/master) - role for [strongSwan](https://www.strongswan.org/) IPSEC VPN
