@@ -72,3 +72,10 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`ansible_controller`](https://git.compraactiva.me/debops/ansible-nmm-ansible-controller/tree/master) - Ansible Controller management role
 - [`golang`](https://git.compraactiva.me/debops/ansible-nmm-golang/tree/master) role for [Go language](https://golang.org/) environment - obsoleted by `golang` role
 - [`composer`](https://git.compraactiva.me/debops/ansible-nmm-composer/tree/master) - role for [PHP Composer](https://getcomposer.org/) - obsoleted by `php` role
+
+### Roles in the [`debops/debops-contrib`](https://github.com/debops/debops-contrib/) repository
+
+This repository is/was meant for Ansible roles that manage non-free or commercial applications. They might be merged in the future into the main DebOps monorepo for better visibility, in a `contrib/` subdirectory.
+
+- [`eset_server`](https://github.com/debops/debops-contrib/tree/master/ansible/roles/debops-contrib.eset_server) - role for the [ESET Remote Administrator](https://www.eset.com/int/business/remote-administrator/download/) server component
+- [`eset_webconsole`](https://github.com/debops/debops-contrib/tree/master/ansible/roles/debops-contrib.eset_webconsole) - role for [ESET Remote Administrator Web Console](https://www.eset.com/int/business/remote-administrator/) component
