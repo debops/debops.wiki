@@ -19,4 +19,16 @@ When a role is ready to be merged, you can create a pull request against the [`d
 
 - [DebOps @ CompraActiva.me](https://git.compraactiva.me/groups/debops)
   - [`predictionio`](https://git.compraactiva.me/debops/ansible-nmm-predictionio/tree/master) - role for [Apache PredictionIO](https://predictionio.apache.org/)
+  - [`logstash`](https://git.compraactiva.me/debops/ansible-nmm-logstash/tree/master) - role for [Logstash](https://www.elastic.co/logstash)
+  - [`bareos_common`](https://git.compraactiva.me/debops/ansible-nmm-bareos-common/tree/master) - role for common Bareos configuration
+  - [`bareos_s3`](https://git.compraactiva.me/debops/ansible-nmm-bareos-s3/tree/master) - role for [Bareos](https://www.bareos.org/en/) Amazon S3 integration
+  - [`mongodb_charts`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-charts/tree/master) - role for [MongoDB Charts](https://docs.mongodb.com/charts/master/) tool
+  - [`rabbitmq`](https://git.compraactiva.me/debops/ansible-nmm-rabbitmq/tree/master) - role for [RabbitMQ](https://www.rabbitmq.com/)
+  - [`hbase`](https://git.compraactiva.me/debops/ansible-nmm-hbase/tree/master) - role for [Apache HBase](https://hbase.apache.org/)
+  - [`hadoop`](https://git.compraactiva.me/debops/ansible-nmm-hadoop/tree/master) - role for [Apache Hadoop](https://hadoop.apache.org/)
   - [`strongswan`](https://git.compraactiva.me/debops/ansible-nmm-strongswan/tree/master) - role for [strongSwan](https://www.strongswan.org/) IPSEC VPN
+  - [`mongodb_server`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-server/tree/master) - role for [MongoDB](https://www.mongodb.com/) service
+  - [`mongodb`](https://git.compraactiva.me/debops/ansible-nmm-mongodb/tree/master) - role for MongoDB client management
+  - [`aws`](https://git.compraactiva.me/debops/ansible-nmm-aws/tree/master) - role for various [Amazon Web Services](https://aws.amazon.com/) configuration
+  - [`sensu`](https://git.compraactiva.me/debops/ansible-nmm-sensu/tree/master) - role for [Sensu](https://sensu.io/)
+  - [`search_guard`](https://git.compraactiva.me/debops/ansible-nmm-search-guard/tree/master) - role for Elasticsearch [Search Guard](https://search-guard.com/) plugin
