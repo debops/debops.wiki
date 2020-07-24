@@ -12,6 +12,13 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`dropbear_initramfs`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.dropbear_initramfs) - setup SSH access to a host during initramfs stage
 - [`firejail`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.firejail) - role for [Firejail](https://firejail.wordpress.com/) sandbox manager
 - [`foodsoft`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.foodsoft) - role for [Foodsoft](https://foodcoops.net/) application
+- [`fuse`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.fuse) - role for [FUSE](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) management
+- [`homeassistant`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.homeassistant) - role for [Home Assistant](https://www.home-assistant.io/)
+- [`kodi`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.kodi) - role for [Kodi](https://kodi.tv/)
+- [`snapshot_snapper`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.snapshot_snapper) - role for [Snapper](http://snapper.io/) filesystem snapshot manager
+- [`tor`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.tor) - role for [Tor](https://www.torproject.org/) overlay network
+- [`volkszaehler`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.volkszaehler) - role for [Volkszaehler](https://github.com/volkszaehler/volkszaehler.org), an Open Source Smart Meter
+- [`x2go_server`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.x2go_server) - role for [X2Go](https://wiki.x2go.org/doku.php) server
 
 ### [CipherMail repository](https://gitlab.com/ciphermail)
 - [`rspamd`](https://gitlab.com/ciphermail/debops.rspamd) - role for [Rspamd](https://rspamd.com/)
