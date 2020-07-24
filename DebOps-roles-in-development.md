@@ -79,3 +79,17 @@ This repository is/was meant for Ansible roles that manage non-free or commercia
 
 - [`eset_server`](https://github.com/debops/debops-contrib/tree/master/ansible/roles/debops-contrib.eset_server) - role for the [ESET Remote Administrator](https://www.eset.com/int/business/remote-administrator/download/) server component
 - [`eset_webconsole`](https://github.com/debops/debops-contrib/tree/master/ansible/roles/debops-contrib.eset_webconsole) - role for [ESET Remote Administrator Web Console](https://www.eset.com/int/business/remote-administrator/) component
+
+### Roles in the [`debops-contrib`](https://github.com/debops-contrib/) GitHub organization
+
+This organization was used to hold third-party Ansible roles when DebOps was split into multiple `git` repositories. Many of the included roles were merged into DebOps since, or obsoleted by new implementations in DebOps. The list below contains remaining roles that don't have equivalents in DebOps yet.
+
+- [`openvpn`](https://github.com/debops-contrib/ansible-openvpn) - role for OpenVPN service
+- [`sentry`](https://github.com/debops-contrib/ansible-sentry) - role for [Sentry](https://sentry.io/) monitoring service
+- [`checkmk_agent`](https://github.com/debops-contrib/ansible-checkmk_agent) - role for [check_mk monitoring agent](https://checkmk.com/cms_wato_monitoringagents.html)
+- [`checkmk_server`](https://github.com/debops-contrib/ansible-checkmk_server) - role for [check_mk](https://checkmk.com/) monitoring service
+- [`collectd`](https://github.com/debops-contrib/ansible-collectd) - role for [collectd](https://collectd.org/) service
+- [`elasticbeats`](https://github.com/debops-contrib/ansible-elasticbeats) - role for [Beats](https://www.elastic.co/beats/) service by Elastic
+- [`gdnsd`](https://github.com/debops-contrib/ansible-gdnsd) - role for [gdnsd](https://gdnsd.org/) DNS server
+- [`varnish`](https://github.com/debops-contrib/ansible-varnish) - role for [Varnish HTTP Cache](https://varnish-cache.org/) service
+- [`lam`](https://github.com/debops-contrib/ansible-lam) - role for [LDAP Account Manager](https://www.ldap-account-manager.org/lamcms/) application
