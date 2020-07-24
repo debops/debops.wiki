@@ -2,49 +2,47 @@ This page is meant to be used to find other people that work on different DebOps
 
 When a role is ready to be merged, you can create a pull request against the [`debops/debops`](https://github.com/debops/debops/) repository for a review and merge.
 
-### Proposed roles
+### [CipherMail repository](https://gitlab.com/ciphermail)
+- [`rspamd`](https://gitlab.com/ciphermail/debops.rspamd) - role for [Rspamd](https://rspamd.com/)
+- [`simplesamlphp`](https://gitlab.com/ciphermail/debops.simplesamlphp) - role for [SimpleSAMLphp](https://simplesamlphp.org/)
+- [`selfservicepassword`](https://gitlab.com/ciphermail/debops.selfservicepassword) - role for [LDAP Self Service Password](https://ltb-project.org/documentation/self-service-password)
+- [`openvpn`](https://gitlab.com/ciphermail/debops.openvpn) - role for [OpenVPN](https://openvpn.net/)
+- [`matomo`](https://gitlab.com/ciphermail/debops.matomo) - role for [Matomo Analytics](https://matomo.org/)
+- [`dhcpd`](https://gitlab.com/ciphermail/debops.dhcpd) - a redesigned role for [ISC DHCP server](https://www.isc.org/dhcp/)
+- [`dnsui`](https://gitlab.com/ciphermail/debops.dnsui) - role for [Opera DNS UI](https://github.com/operasoftware/dns-ui)
+- [`powerdns_auth`](https://gitlab.com/ciphermail/debops.powerdns_auth) - role for [PowerDNS](https://www.powerdns.com/) authoritative server
 
-- [CipherMail repository](https://gitlab.com/ciphermail)
-  - [`rspamd`](https://gitlab.com/ciphermail/debops.rspamd) - role for [Rspamd](https://rspamd.com/)
-  - [`simplesamlphp`](https://gitlab.com/ciphermail/debops.simplesamlphp) - role for [SimpleSAMLphp](https://simplesamlphp.org/)
-  - [`selfservicepassword`](https://gitlab.com/ciphermail/debops.selfservicepassword) - role for [LDAP Self Service Password](https://ltb-project.org/documentation/self-service-password)
-  - [`openvpn`](https://gitlab.com/ciphermail/debops.openvpn) - role for [OpenVPN](https://openvpn.net/)
-  - [`matomo`](https://gitlab.com/ciphermail/debops.matomo) - role for [Matomo Analytics](https://matomo.org/)
-  - [`dhcpd`](https://gitlab.com/ciphermail/debops.dhcpd) - a redesigned role for [ISC DHCP server](https://www.isc.org/dhcp/)
-  - [`dnsui`](https://gitlab.com/ciphermail/debops.dnsui) - role for [Opera DNS UI](https://github.com/operasoftware/dns-ui)
-  - [`powerdns_auth`](https://gitlab.com/ciphermail/debops.powerdns_auth) - role for [PowerDNS](https://www.powerdns.com/) authoritative server
+### [Beuth HRZ DebOps roles](https://gitlab.beuth-hochschule.de/HRZ-debops-roles) repository
+- [`nav`](https://gitlab.beuth-hochschule.de/HRZ-debops-roles/nav) - role for [Network Administration Visualised](https://nav.uninett.no/)
 
-- [Beuth HRZ DebOps roles](https://gitlab.beuth-hochschule.de/HRZ-debops-roles) repository
-  - [`nav`](https://gitlab.beuth-hochschule.de/HRZ-debops-roles/nav) - role for [Network Administration Visualised](https://nav.uninett.no/)
-
-- [DebOps @ CompraActiva.me](https://git.compraactiva.me/groups/debops)
-  - [`predictionio`](https://git.compraactiva.me/debops/ansible-nmm-predictionio/tree/master) - role for [Apache PredictionIO](https://predictionio.apache.org/)
-  - [`logstash`](https://git.compraactiva.me/debops/ansible-nmm-logstash/tree/master) - role for [Logstash](https://www.elastic.co/logstash)
-  - [`bareos_client`](https://git.compraactiva.me/debops/ansible-nmm-bareos-client/tree/master) role for Bareos backup client
-  - [`bareos_common`](https://git.compraactiva.me/debops/ansible-nmm-bareos-common/tree/master) - role for common Bareos configuration
-  - [`bareos_director`](https://git.compraactiva.me/debops/ansible-nmm-bareos-director/tree/master) - role for Bareos Director service
-  - [`bareos_s3`](https://git.compraactiva.me/debops/ansible-nmm-bareos-s3/tree/master) - role for [Bareos](https://www.bareos.org/en/) Amazon S3 integration
-  - [`bareos_storage`](https://git.compraactiva.me/debops/ansible-nmm-bareos-storage/tree/master) - role for Bareos Storage service
-  - [`bareos_webui`](https://git.compraactiva.me/debops/ansible-nmm-bareos-webui/tree/master) - role for Bareos Web interface
-  - [`mongodb_charts`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-charts/tree/master) - role for [MongoDB Charts](https://docs.mongodb.com/charts/master/) tool
-  - [`rabbitmq`](https://git.compraactiva.me/debops/ansible-nmm-rabbitmq/tree/master) - role for [RabbitMQ](https://www.rabbitmq.com/)
-  - [`hbase`](https://git.compraactiva.me/debops/ansible-nmm-hbase/tree/master) - role for [Apache HBase](https://hbase.apache.org/)
-  - [`hadoop`](https://git.compraactiva.me/debops/ansible-nmm-hadoop/tree/master) - role for [Apache Hadoop](https://hadoop.apache.org/)
-  - [`strongswan`](https://git.compraactiva.me/debops/ansible-nmm-strongswan/tree/master) - role for [strongSwan](https://www.strongswan.org/) IPSEC VPN
-  - [`mongodb_server`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-server/tree/master) - role for [MongoDB](https://www.mongodb.com/) service
-  - [`mongodb`](https://git.compraactiva.me/debops/ansible-nmm-mongodb/tree/master) - role for MongoDB client management
-  - [`aws`](https://git.compraactiva.me/debops/ansible-nmm-aws/tree/master) - role for various [Amazon Web Services](https://aws.amazon.com/) configuration
-  - [`sensu`](https://git.compraactiva.me/debops/ansible-nmm-sensu/tree/master) - role for [Sensu](https://sensu.io/)
-  - [`search_guard`](https://git.compraactiva.me/debops/ansible-nmm-search-guard/tree/master) - role for Elasticsearch [Search Guard](https://search-guard.com/) plugin
-  - [`php_sqlsrv`](https://git.compraactiva.me/debops/ansible-nmm-php-sqlsrv/tree/master) - role for [Microsoft SQL drivers](https://www.microsoft.com/en-us/download/details.aspx?id=20098) for PHP
-  - [`filebeat`](https://git.compraactiva.me/debops/ansible-nmm-filebeat/tree/master) - role for [Filebeat](https://www.elastic.co/beats/filebeat)
-  - [`confluence`](https://git.compraactiva.me/debops/ansible-nmm-confluence/tree/master) - role for [Atlassian Confluence](https://www.atlassian.com/pl/software/confluence)
-  - [`jira`](https://git.compraactiva.me/debops/ansible-nmm-jira/tree/master) - role for [Atlassian Jira](https://www.atlassian.com/pl/software/jira)
-  - [`grafana`](https://git.compraactiva.me/debops/ansible-nmm-grafana/tree/master) - role for [Grafana](https://grafana.com/)
-  - [`nexus`](https://git.compraactiva.me/debops/ansible-nmm-nexus/tree/master) - role for [Nexus Repository Manager](https://www.sonatype.com/nexus-repository-oss) (OSS)
-  - [`proxmox_lxc`](https://git.compraactiva.me/debops/ansible-nmm-proxmox-lxc/tree/master) - management of LXC containers in [Proxmox](https://pve.proxmox.com/wiki/Linux_Container)
-  - [`android_sdk`](https://git.compraactiva.me/debops/ansible-nmm-android-sdk/tree/master) - role for [Android SDK](https://developer.android.com/studio)
-  - [`spark`](https://git.compraactiva.me/debops/ansible-nmm-spark/tree/master) - role for [Apache Spark](https://spark.apache.org/)
-  - [`gpg`](https://git.compraactiva.me/debops/ansible-nmm-gpg/tree/master) - role for GPG key management
-  - [`oracle_java`](https://git.compraactiva.me/debops/ansible-nmm-oracle-java/tree/master) - role for [Oracle Java](https://java.com/)
-  - [`codoforum`](https://git.compraactiva.me/debops/ansible-nmm-codoforum/tree/master) - role for [Codoforum](https://codoforum.com/)
+### [DebOps @ CompraActiva.me](https://git.compraactiva.me/groups/debops)
+- [`predictionio`](https://git.compraactiva.me/debops/ansible-nmm-predictionio/tree/master) - role for [Apache PredictionIO](https://predictionio.apache.org/)
+- [`logstash`](https://git.compraactiva.me/debops/ansible-nmm-logstash/tree/master) - role for [Logstash](https://www.elastic.co/logstash)
+- [`bareos_client`](https://git.compraactiva.me/debops/ansible-nmm-bareos-client/tree/master) role for Bareos backup client
+- [`bareos_common`](https://git.compraactiva.me/debops/ansible-nmm-bareos-common/tree/master) - role for common Bareos configuration
+- [`bareos_director`](https://git.compraactiva.me/debops/ansible-nmm-bareos-director/tree/master) - role for Bareos Director service
+- [`bareos_s3`](https://git.compraactiva.me/debops/ansible-nmm-bareos-s3/tree/master) - role for [Bareos](https://www.bareos.org/en/) Amazon S3 integration
+- [`bareos_storage`](https://git.compraactiva.me/debops/ansible-nmm-bareos-storage/tree/master) - role for Bareos Storage service
+- [`bareos_webui`](https://git.compraactiva.me/debops/ansible-nmm-bareos-webui/tree/master) - role for Bareos Web interface
+- [`mongodb_charts`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-charts/tree/master) - role for [MongoDB Charts](https://docs.mongodb.com/charts/master/) tool
+- [`rabbitmq`](https://git.compraactiva.me/debops/ansible-nmm-rabbitmq/tree/master) - role for [RabbitMQ](https://www.rabbitmq.com/)
+- [`hbase`](https://git.compraactiva.me/debops/ansible-nmm-hbase/tree/master) - role for [Apache HBase](https://hbase.apache.org/)
+- [`hadoop`](https://git.compraactiva.me/debops/ansible-nmm-hadoop/tree/master) - role for [Apache Hadoop](https://hadoop.apache.org/)
+- [`strongswan`](https://git.compraactiva.me/debops/ansible-nmm-strongswan/tree/master) - role for [strongSwan](https://www.strongswan.org/) IPSEC VPN
+- [`mongodb_server`](https://git.compraactiva.me/debops/ansible-nmm-mongodb-server/tree/master) - role for [MongoDB](https://www.mongodb.com/) service
+- [`mongodb`](https://git.compraactiva.me/debops/ansible-nmm-mongodb/tree/master) - role for MongoDB client management
+- [`aws`](https://git.compraactiva.me/debops/ansible-nmm-aws/tree/master) - role for various [Amazon Web Services](https://aws.amazon.com/) configuration
+- [`sensu`](https://git.compraactiva.me/debops/ansible-nmm-sensu/tree/master) - role for [Sensu](https://sensu.io/)
+- [`search_guard`](https://git.compraactiva.me/debops/ansible-nmm-search-guard/tree/master) - role for Elasticsearch [Search Guard](https://search-guard.com/) plugin
+- [`php_sqlsrv`](https://git.compraactiva.me/debops/ansible-nmm-php-sqlsrv/tree/master) - role for [Microsoft SQL drivers](https://www.microsoft.com/en-us/download/details.aspx?id=20098) for PHP
+- [`filebeat`](https://git.compraactiva.me/debops/ansible-nmm-filebeat/tree/master) - role for [Filebeat](https://www.elastic.co/beats/filebeat)
+- [`confluence`](https://git.compraactiva.me/debops/ansible-nmm-confluence/tree/master) - role for [Atlassian Confluence](https://www.atlassian.com/pl/software/confluence)
+- [`jira`](https://git.compraactiva.me/debops/ansible-nmm-jira/tree/master) - role for [Atlassian Jira](https://www.atlassian.com/pl/software/jira)
+- [`grafana`](https://git.compraactiva.me/debops/ansible-nmm-grafana/tree/master) - role for [Grafana](https://grafana.com/)
+- [`nexus`](https://git.compraactiva.me/debops/ansible-nmm-nexus/tree/master) - role for [Nexus Repository Manager](https://www.sonatype.com/nexus-repository-oss) (OSS)
+- [`proxmox_lxc`](https://git.compraactiva.me/debops/ansible-nmm-proxmox-lxc/tree/master) - management of LXC containers in [Proxmox](https://pve.proxmox.com/wiki/Linux_Container)
+- [`android_sdk`](https://git.compraactiva.me/debops/ansible-nmm-android-sdk/tree/master) - role for [Android SDK](https://developer.android.com/studio)
+- [`spark`](https://git.compraactiva.me/debops/ansible-nmm-spark/tree/master) - role for [Apache Spark](https://spark.apache.org/)
+- [`gpg`](https://git.compraactiva.me/debops/ansible-nmm-gpg/tree/master) - role for GPG key management
+- [`oracle_java`](https://git.compraactiva.me/debops/ansible-nmm-oracle-java/tree/master) - role for [Oracle Java](https://java.com/)
+- [`codoforum`](https://git.compraactiva.me/debops/ansible-nmm-codoforum/tree/master) - role for [Codoforum](https://codoforum.com/)
