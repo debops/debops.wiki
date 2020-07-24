@@ -8,6 +8,10 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 
 - [`apparmor`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.apparmor) - role for [AppaArmor](https://en.wikipedia.org/wiki/AppArmor) management
 - [`bitcoind`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.bitcoind) - role for [`bitcoind`](https://en.bitcoin.it/wiki/Bitcoind) service
+- [`btrfs`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.btrfs) - management of [brtfs](https://btrfs.wiki.kernel.org/index.php/Main_Page) [subvolumes](https://btrfs.wiki.kernel.org/index.php/Manpage/btrfs-subvolume)
+- [`dropbear_initramfs`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.dropbear_initramfs) - setup SSH access to a host during initramfs stage
+- [`firejail`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.firejail) - role for [Firejail](https://firejail.wordpress.com/) sandbox manager
+- [`foodsoft`](https://github.com/debops/debops/tree/master/ansible/roles/debops-contrib.foodsoft) - role for [Foodsoft](https://foodcoops.net/) application
 
 ### [CipherMail repository](https://gitlab.com/ciphermail)
 - [`rspamd`](https://gitlab.com/ciphermail/debops.rspamd) - role for [Rspamd](https://rspamd.com/)
