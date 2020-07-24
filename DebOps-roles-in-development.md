@@ -32,3 +32,5 @@ When a role is ready to be merged, you can create a pull request against the [`d
   - [`aws`](https://git.compraactiva.me/debops/ansible-nmm-aws/tree/master) - role for various [Amazon Web Services](https://aws.amazon.com/) configuration
   - [`sensu`](https://git.compraactiva.me/debops/ansible-nmm-sensu/tree/master) - role for [Sensu](https://sensu.io/)
   - [`search_guard`](https://git.compraactiva.me/debops/ansible-nmm-search-guard/tree/master) - role for Elasticsearch [Search Guard](https://search-guard.com/) plugin
+  - [`php_sqlsrv`](https://git.compraactiva.me/debops/ansible-nmm-php-sqlsrv/tree/master) - role for [Microsoft SQL drivers](https://www.microsoft.com/en-us/download/details.aspx?id=20098) for PHP
+  - [`filebeat`](https://git.compraactiva.me/debops/ansible-nmm-filebeat/tree/master) - role for [Filebeat](https://www.elastic.co/beats/filebeat)
