@@ -29,6 +29,8 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`dhcpd`](https://gitlab.com/ciphermail/debops.dhcpd) - a redesigned role for [ISC DHCP server](https://www.isc.org/dhcp/)
 - [`dnsui`](https://gitlab.com/ciphermail/debops.dnsui) - role for [Opera DNS UI](https://github.com/operasoftware/dns-ui)
 - [`powerdns_auth`](https://gitlab.com/ciphermail/debops.powerdns_auth) - role for [PowerDNS](https://www.powerdns.com/) authoritative server
+- [`restic`](https://gitlab.com/ciphermail/debops.restic) - role for [Restic](https://restic.net/) backup software
+- [`remirror`](https://gitlab.com/ciphermail/debops.remirror) - role for [remirror](https://github.com/yobert/remirror) caching proxy
 
 ### [Beuth HRZ DebOps roles](https://gitlab.beuth-hochschule.de/HRZ-debops-roles) repository
 - [`nav`](https://gitlab.beuth-hochschule.de/HRZ-debops-roles/nav) - role for [Network Administration Visualised](https://nav.uninett.no/)
