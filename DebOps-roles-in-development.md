@@ -75,6 +75,14 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`golang`](https://git.compraactiva.me/debops/ansible-nmm-golang/tree/master) role for [Go language](https://golang.org/) environment - obsoleted by `golang` role
 - [`composer`](https://git.compraactiva.me/debops/ansible-nmm-composer/tree/master) - role for [PHP Composer](https://getcomposer.org/) - obsoleted by `php` role
 
+### [ypid roles](https://github.com/ypid?tab=repositories)
+- [`wireguard`](https://github.com/ypid/ansible-wireguard/tree/prepare-for-debops) - Role for [WireGuard](https://www.wireguard.com/)
+- [`mandos`](https://github.com/ypid/ansible-mandos) - Role for [Mandos](https://www.recompile.se/mandos)
+- [`dm`](https://github.com/ypid/ansible-dm/tree/master) - Role to configure different display managers
+- [`plymouth`](https://github.com/ypid/ansible-plymouth/tree/master) - Role to configure [plymouth](https://wiki.debian.org/plymouth)
+
+See also https://github.com/ypid/ypid-ansible-common/tree/master/roles_ypid
+
 ### Roles in the [`debops/debops-contrib`](https://github.com/debops/debops-contrib/) repository
 
 This repository is/was meant for Ansible roles that manage non-free or commercial applications. They might be merged in the future into the main DebOps monorepo for better visibility, in a `contrib/` subdirectory.
