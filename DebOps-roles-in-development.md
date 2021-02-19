@@ -80,6 +80,7 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`mandos`](https://github.com/ypid/ansible-mandos) - Role for [Mandos](https://www.recompile.se/mandos)
 - [`dm`](https://github.com/ypid/ansible-dm/tree/master) - Role to configure different display managers
 - [`plymouth`](https://github.com/ypid/ansible-plymouth/tree/master) - Role to configure [plymouth](https://wiki.debian.org/plymouth)
+- [`jellyfin`](https://github.com/ypid/debops/tree/add/jellyfin) - Role for [Jellyfin](https://jellyfin.org/)
 
 See also https://github.com/ypid/ypid-ansible-common/tree/master/roles_ypid
 
