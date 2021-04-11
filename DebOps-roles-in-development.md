@@ -81,6 +81,8 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`dm`](https://github.com/ypid/ansible-dm/tree/master) - Role to configure different display managers
 - [`plymouth`](https://github.com/ypid/ansible-plymouth/tree/master) - Role to configure [plymouth](https://wiki.debian.org/plymouth)
 - [`jellyfin`](https://github.com/ypid/debops/tree/add/jellyfin) - Role for [Jellyfin](https://jellyfin.org/)
+- [`searx`](https://github.com/ypid/debops/tree/add/searx) - Role for [searx](https://searx.github.io/searx/)
+
 
 See also https://github.com/ypid/ypid-ansible-common/tree/master/roles_ypid
 
