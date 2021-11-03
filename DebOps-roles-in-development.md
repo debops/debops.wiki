@@ -100,7 +100,7 @@ This repository is/was meant for Ansible roles that manage non-free or commercia
 This organization was used to hold third-party Ansible roles when DebOps was split into multiple `git` repositories. Many of the included roles were merged into DebOps since, or obsoleted by new implementations in DebOps. The list below contains remaining roles that don't have equivalents in DebOps yet.
 
 - [`openvpn`](https://github.com/debops-contrib/ansible-openvpn) - role for OpenVPN service
-- [`sentry`](https://github.com/debops-contrib/ansible-sentry) - role for [Sentry](https://sentry.io/) monitoring service
+- [`sentry`](https://github.com/debops-contrib/ansible-sentry) - role for [Sentry](https://sentry.io/) monitoring service (outdated / unmaintained)
 - [`checkmk_agent`](https://github.com/debops-contrib/ansible-checkmk_agent) - role for [check_mk monitoring agent](https://checkmk.com/cms_wato_monitoringagents.html)
 - [`checkmk_server`](https://github.com/debops-contrib/ansible-checkmk_server) - role for [check_mk](https://checkmk.com/) monitoring service
 - [`collectd`](https://github.com/debops-contrib/ansible-collectd) - role for [collectd](https://collectd.org/) service
