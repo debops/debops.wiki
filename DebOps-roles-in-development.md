@@ -21,16 +21,13 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`x2go_server`](https://github.com/debops/debops/tree/master/ansible/roles/x2go_server) - role for [X2Go](https://wiki.x2go.org/doku.php) server
 
 ### [CipherMail repository](https://gitlab.com/ciphermail?filter=debops)
-- [`dhcpd`](https://gitlab.com/ciphermail/debops.dhcpd) - a redesigned role for [ISC DHCP server](https://www.isc.org/dhcp/)
 - [`dnsui`](https://gitlab.com/ciphermail/debops.dnsui) - role for [Opera DNS UI](https://github.com/operasoftware/dns-ui)
 - [`matomo`](https://gitlab.com/ciphermail/debops.matomo) - role for [Matomo Analytics](https://matomo.org/)
 - [`nut`](https://gitlab.com/ciphermail/debops.nut) - role for [Network UPS Tools](https://networkupstools.org/)
 - [`openvpn`](https://gitlab.com/ciphermail/debops.openvpn) - role for [OpenVPN](https://openvpn.net/)
 - [`postsrsd`](https://gitlab.com/ciphermail/debops.postsrsd) - role for [PostSRSd](https://github.com/roehling/postsrsd) Postfix Sender Rewriting Scheme daemon
-- [`powerdns_auth`](https://gitlab.com/ciphermail/debops.powerdns_auth) - role for [PowerDNS](https://www.powerdns.com/) authoritative server
 - [`remirror`](https://gitlab.com/ciphermail/debops.remirror) - role for [remirror](https://github.com/yobert/remirror) caching proxy
 - [`restic`](https://gitlab.com/ciphermail/debops.restic) - role for [Restic](https://restic.net/) backup software
-- [`rspamd`](https://gitlab.com/ciphermail/debops.rspamd) - role for [Rspamd](https://rspamd.com/)
 - [`selfservicepassword`](https://gitlab.com/ciphermail/debops.selfservicepassword) - role for [LDAP Self Service Password](https://ltb-project.org/documentation/self-service-password)
 - [`simplesamlphp`](https://gitlab.com/ciphermail/debops.simplesamlphp) - role for [SimpleSAMLphp](https://simplesamlphp.org/)
 
