@@ -20,7 +20,7 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`volkszaehler`](https://github.com/debops/debops/tree/master/ansible/roles/volkszaehler) - role for [Volkszaehler](https://github.com/volkszaehler/volkszaehler.org), an Open Source Smart Meter
 - [`x2go_server`](https://github.com/debops/debops/tree/master/ansible/roles/x2go_server) - role for [X2Go](https://wiki.x2go.org/doku.php) server
 
-### [CipherMail repository](https://gitlab.com/ciphermail?filter=debops)
+### CipherMail repository
 - [`dnsui`](https://gitlab.com/ciphermail/debops.dnsui) - role for [Opera DNS UI](https://github.com/operasoftware/dns-ui)
 - [`matomo`](https://gitlab.com/ciphermail/debops.matomo) - role for [Matomo Analytics](https://matomo.org/)
 - [`nut`](https://gitlab.com/ciphermail/debops.nut) - role for [Network UPS Tools](https://networkupstools.org/)
