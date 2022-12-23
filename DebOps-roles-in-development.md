@@ -76,6 +76,7 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 
 ### [ypid roles](https://github.com/ypid?tab=repositories)
 - [`wireguard`](https://github.com/ypid/ansible-wireguard/tree/prepare-for-debops) - Role for [WireGuard](https://www.wireguard.com/)
+- [`borgbackup`](https://github.com/ypid/debops/tree/add/debops.borgbackup) - Role for [BorgBackup](https://www.borgbackup.org/), [GitHub issue about the role](https://github.com/debops/debops/issues/792)
 - [`mandos`](https://github.com/ypid/ansible-mandos) - Role for [Mandos](https://www.recompile.se/mandos)
 - [`dm`](https://github.com/ypid/ansible-dm/tree/master) - Role to configure different display managers
 - [`plymouth`](https://github.com/ypid/ansible-plymouth/tree/master) - Role to configure [plymouth](https://wiki.debian.org/plymouth)
