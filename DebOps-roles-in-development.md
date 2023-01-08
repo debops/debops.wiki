@@ -75,14 +75,15 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 - [`composer`](https://git.compraactiva.me/debops/ansible-nmm-composer/tree/master) - role for [PHP Composer](https://getcomposer.org/) - obsoleted by `php` role
 
 ### [ypid roles](https://github.com/ypid?tab=repositories)
-- [`wireguard`](https://github.com/ypid/ansible-wireguard/tree/prepare-for-debops) - Role for [WireGuard](https://www.wireguard.com/)
-- [`borgbackup`](https://github.com/ypid/debops/tree/add/debops.borgbackup) - Role for [BorgBackup](https://www.borgbackup.org/), [GitHub issue about the role](https://github.com/debops/debops/issues/792)
-- [`mandos`](https://github.com/ypid/ansible-mandos) - Role for [Mandos](https://www.recompile.se/mandos)
-- [`dm`](https://github.com/ypid/ansible-dm/tree/master) - Role to configure different display managers
-- [`plymouth`](https://github.com/ypid/ansible-plymouth/tree/master) - Role to configure [plymouth](https://wiki.debian.org/plymouth)
-- [`jellyfin`](https://github.com/ypid/debops/tree/add/jellyfin) - Role for [Jellyfin](https://jellyfin.org/)
-- [`searx`](https://github.com/ypid/debops/tree/add/searx) - Role for [searx](https://searx.github.io/searx/)
 
+- [`borgbackup`](https://github.com/ypid/debops/tree/add/debops.borgbackup) - Role for [BorgBackup](https://www.borgbackup.org/), [GitHub issue about the role](https://github.com/debops/debops/issues/792)
+- [`dm`](https://github.com/ypid/ansible-dm/tree/master) - Role to configure different display managers
+- [`jellyfin`](https://github.com/ypid/debops/tree/add/jellyfin) - Role for [Jellyfin](https://jellyfin.org/)
+- [`mandos`](https://github.com/ypid/ansible-mandos) - Role for [Mandos](https://www.recompile.se/mandos)
+- [`nodered`](https://github.com/ypid/debops/tree/add/nodered) - Role for [Node-RED](https://nodered.org/)
+- [`plymouth`](https://github.com/ypid/ansible-plymouth/tree/master) - Role to configure [plymouth](https://wiki.debian.org/plymouth)
+- [`searx`](https://github.com/ypid/debops/tree/add/searx) - Role for [searx](https://searx.github.io/searx/)
+- [`wireguard`](https://github.com/ypid/ansible-wireguard/tree/prepare-for-debops) - Role for [WireGuard](https://www.wireguard.com/)
 
 See also https://github.com/ypid/ypid-ansible-common/tree/master/roles_ypid
 
