@@ -76,14 +76,14 @@ These roles are already merged in the monorepo, but they are not yet integrated 
 
 ### [ypid roles](https://github.com/ypid?tab=repositories)
 
-- [`borgbackup`](https://github.com/ypid/debops/tree/add/debops.borgbackup) - Role for [BorgBackup](https://www.borgbackup.org/), [GitHub issue about the role](https://github.com/debops/debops/issues/792)
+- [`borgbackup`](https://github.com/ypid/debops/tree/add/debops.borgbackup/ansible/roles/borgbackup) - Role for [BorgBackup](https://www.borgbackup.org/), [GitHub issue about the role](https://github.com/debops/debops/issues/792)
 - [`dm`](https://github.com/ypid/ansible-dm/tree/master) - Role to configure different display managers
-- [`firefly`](https://github.com/ypid/debops/tree/add/debops.firefly) - Role for [Firefly III](https://firefly-iii.org/), see https://github.com/debops/debops/pull/1107 for previous discussion.
-- [`jellyfin`](https://github.com/ypid/debops/tree/add/jellyfin) - Role for [Jellyfin](https://jellyfin.org/)
+- [`firefly`](https://github.com/ypid/debops/tree/add/debops.firefly/ansible/roles/debops.firefly) - Role for [Firefly III](https://firefly-iii.org/), see https://github.com/debops/debops/pull/1107 for previous discussion.
+- [`jellyfin`](https://github.com/ypid/debops/tree/add/jellyfin/ansible/roles/jellyfin) - Role for [Jellyfin](https://jellyfin.org/)
 - [`mandos`](https://github.com/ypid/ansible-mandos) - Role for [Mandos](https://www.recompile.se/mandos)
-- [`nodered`](https://github.com/ypid/debops/tree/add/nodered) - Role for [Node-RED](https://nodered.org/)
+- [`nodered`](https://github.com/ypid/debops/tree/add/nodered/ansible/roles/nodered) - Role for [Node-RED](https://nodered.org/)
 - [`plymouth`](https://github.com/ypid/ansible-plymouth/tree/master) - Role to configure [plymouth](https://wiki.debian.org/plymouth)
-- [`searx`](https://github.com/ypid/debops/tree/add/searx) - Role for [searx](https://searx.github.io/searx/)
+- [`searx`](https://github.com/ypid/debops/tree/add/searx/ansible/roles/searx) - Role for [searx](https://searx.github.io/searx/)
 - [`wireguard`](https://github.com/ypid/ansible-wireguard/tree/prepare-for-debops) - Role for [WireGuard](https://www.wireguard.com/)
 
 See also https://github.com/ypid/ypid-ansible-common/tree/master/roles_ypid
